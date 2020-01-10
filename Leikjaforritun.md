@@ -1,0 +1,1 @@
+Wiki fyrir Spurningar og svör í Leikjaforritun 1
